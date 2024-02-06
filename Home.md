@@ -1,4 +1,4 @@
-Welcome to the qa_guru_python_10_9 wiki!
+Установка Allure - Windows
 
 ### Установить Scoop
 Typical Installation
