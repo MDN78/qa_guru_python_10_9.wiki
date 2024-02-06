@@ -8,7 +8,8 @@ scoop will be install to ```C:\Users\<YOUR USERNAME>\scoop```.
 
 ```irm get.scoop.sh | iex```
 
-## Открыть PowerShell (не как администратор) и командой установить allure - так установиться последняя версия
+## PowerShell
+Открыть PowerShell (не как администратор) и командой установить allure - так установиться последняя версия
 
 ```scoop install allure```
 
