@@ -13,7 +13,7 @@ scoop will be install to ```C:\Users\<YOUR USERNAME>\scoop```.
 
 ```scoop install allure```
 
-далее команда `allure serve allure_results` или с указанием пути где эта папка
+После запуска тестов, для формирования отчетов - команда `allure serve allure_results` или с указанием пути где эта папка
 
 ### Документация Allure
 [docs](https://allurereport.org/docs/#_installing_a_commandline)
