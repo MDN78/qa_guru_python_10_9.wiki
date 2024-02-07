@@ -21,12 +21,12 @@ scoop will be install to ```C:\Users\<YOUR USERNAME>\scoop```.
 
 Можно прописать в файле `pytest.ini` как опцию запуска:
 
-`
+```
 [pytest]
 addopts =
     --alluredir=allure_results
     --clean-alluredir
-`
+```
 
 где команда `--clean-alluredir` очищает папку с результатами предыдущих запусков тестов
 
