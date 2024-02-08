@@ -1,3 +1,6 @@
+## Установка Java
+
+
 ## Установка Allure - Windows
 Осуществляется установкой двух пакетов - клиент на windows + библиотека в проекте через IDE
 ### Установить Scoop
@@ -36,3 +39,19 @@ addopts =
 
 ### Документация Allure
 [docs](https://allurereport.org/docs/#_installing_a_commandline)
+
+### Установка Allure вручную
+
+[Актуальная версия Allure](https://repo.maven.apache.org/maven2/io/qameta/allure/allure-commandline/)
+
+1) качаем архив allure-commandline-2.20.1.zip
+
+2) Разархивируем в корень проекта, получаем папку allure-2.20.1
+
+3) Переименовываем для удобства папку allure-2.20.1 в allure
+
+Аллюр по быстрому готов, теперь запускать отчет можно из корня проекта командой (если папка с результатами в allure-result и она в корне проекта):
+
+Mac: `allure/bin/allure serve`
+
+Win: `allure/bin/allure.bat serve`
